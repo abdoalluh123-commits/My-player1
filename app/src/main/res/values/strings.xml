@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">MY Player</string>
+    <string name="brand_title">MY PLAYER</string>
+    <string name="brand_subtitle">STUDIO SYNTH</string>
+    <string name="section_now_playing">NOW PLAYING</string>
+    <string name="section_playlist">PLAYLIST</string>
+    <string name="playlist_drag_hint">Drag handle to reorder</string>
+    <string name="action_import_audio">Add Audio</string>
+    <string name="action_play">Play</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_next">Next track</string>
+    <string name="action_previous">Previous track</string>
+    <string name="action_shuffle">Toggle shuffle</string>
+    <string name="action_repeat">Cycle repeat mode</string>
+    <string name="action_remove_track">Remove imported track</string>
+    <string name="action_reset_order">Reset order</string>
+    <string name="action_move_up">Move track up</string>
+    <string name="action_move_down">Move track down</string>
+    <string name="cd_drag_handle">Drag to reorder %1$s</string>
+    <string name="cd_album_art">Album artwork for %1$s</string>
+    <string name="badge_synth">SYNTH</string>
+    <string name="badge_local">LOCAL</string>
+    <string name="badge_saved">SAVED</string>
+    <string name="empty_playlist_title">Your playlist is empty</string>
+    <string name="empty_playlist_hint">Import a local audio file or reset the studio synth tracks.</string>
+    <string name="error_local_file">Could not play this audio file. Try re-importing it.</string>
+    <string name="error_audio_engine">Audio engine encountered an error.</string>
+    <string name="imported_toast">Added %1$s to playlist</string>
+    <string name="order_saved_label">Order saved locally</string>
+    <string name="unknown_artist">Local Audio</string>
+    <string name="tracks_count">%1$d TRACKS</string>
+    <string name="repeat_off">Repeat off</string>
+    <string name="repeat_all">Repeat all</string>
+    <string name="repeat_one">Repeat one</string>
+    <string name="status_live">LIVE</string>
+    <string name="status_ready">READY</string>
+</resources>

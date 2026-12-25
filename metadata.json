@@ -1,0 +1,6 @@
+{
+  "name": "MY Player",
+  "description": "A dark obsidian-and-amber music player featuring real-time synthesized audio tracks, local audio file import, and a drag-to-reorder persistent playlist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
